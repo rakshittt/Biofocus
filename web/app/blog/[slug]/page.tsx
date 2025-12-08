@@ -1,7 +1,8 @@
 import { LandingNav } from '../../../components/LandingNav';
 import { LandingFooter } from '../../../components/LandingFooter';
 
-export default function BlogPost({ params }: { params: { slug: string } }) {
+export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
+    const { slug } = await params;
     return (
         <div className="min-h-screen bg-white dark:bg-black text-zinc-900 dark:text-white">
             <LandingNav />
