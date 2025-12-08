@@ -154,7 +154,7 @@ function DataFetcher({ onStationsUpdate }: { onStationsUpdate: (stations: any[])
 }
 
 
-function MapControls({ onLocate }: { onLocate: () => void }) {
+function MapControls() {
     const map = useMap();
     return (
         <div className="absolute bottom-8 right-6 z-[400] flex flex-col items-end gap-3">
@@ -176,7 +176,10 @@ function MapControls({ onLocate }: { onLocate: () => void }) {
             </div>
 
             <button
-                onClick={onLocate}
+                onClick={() => {
+                    map.locate({ setView: true, maxZoom: 12 });
+                    toast.info("Locating you...");
+                }}
                 className="bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md text-zinc-900 dark:text-white px-4 py-3 rounded-xl shadow-xl hover:bg-zinc-50 dark:hover:bg-black transition-all border border-zinc-200 dark:border-zinc-800 flex items-center gap-2 font-bold text-sm group"
             >
                 <Navigation className="w-4 h-4 text-green-600 group-hover:rotate-45 transition-transform" />
@@ -370,8 +373,7 @@ export default function AQIMap() {
                 <MapController selectedCity={selectedCity} />
                 <DataFetcher onStationsUpdate={setBoundStations} />
 
-                {/* Controls and Marker integrated via ref not needed, just plain event propagation via map instance */}
-                <MapControls onLocate={() => { /* We need a way to trigger map.locate() using the map instance available in children */ }} />
+                <MapControls />
                 {/* Actually MapControls is inside MapContainer so it has access to map. We can just call map.locate() inside MapControls */}
 
                 <LocationMarker onUpdate={(me) => setSelectedCity(me)} />
