@@ -22,6 +22,9 @@ export function LandingNav() {
                         <Link href="#features" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
                             Features
                         </Link>
+                        <Link href="/map" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
+                            Live Map
+                        </Link>
                         <Link href="/blog" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
                             Science
                         </Link>
