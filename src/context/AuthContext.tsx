@@ -17,13 +17,30 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-    const [user, setUser] = useState<User | null>(null);
+    const [user, setUser] = useState<User | null>(() => {
+        const storedUser = localStorage.getItem('user');
+        return storedUser ? JSON.parse(storedUser) : null;
+    });
 
     const login = async (email: string, password: string) => {
         try {
             await api.login(email, password);
-            // In a real app, we'd fetch the user profile here
-            setUser({ email });
+
+            // Fetch full profile from session
+            const session = await api.getSession();
+            if (session?.user) {
+                const userData = {
+                    email: session.user.email,
+                    name: session.user.name
+                };
+                setUser(userData);
+                localStorage.setItem('user', JSON.stringify(userData));
+            } else {
+                // Fallback if session fetch fails but login succeeded
+                const userData = { email };
+                setUser(userData);
+                localStorage.setItem('user', JSON.stringify(userData));
+            }
         } catch (e) {
             console.error(e);
             throw e;
@@ -37,6 +54,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
     const logout = () => {
         setUser(null);
+        localStorage.removeItem('user');
         // Call logout API if needed
     };
 

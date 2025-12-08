@@ -25,7 +25,11 @@ interface SavedLocation {
 
 type Tab = "monitor" | "setup" | "pro" | "history";
 
-export const Dashboard: React.FC = () => {
+interface DashboardProps {
+    onProfileClick?: () => void;
+}
+
+export const Dashboard: React.FC<DashboardProps> = ({ onProfileClick }) => {
     const { theme, toggleTheme } = useTheme();
     const [activeTab, setActiveTab] = useState<Tab>("monitor");
 
@@ -314,8 +318,12 @@ export const Dashboard: React.FC = () => {
                     </button>
 
                     <div className="relative group">
-                        <button className="p-2 bg-gray-100 dark:bg-zinc-800 hover:bg-gray-200 dark:hover:bg-zinc-700 text-gray-600 dark:text-zinc-400 rounded transition-colors">
-                            ❤️
+                        <button
+                            onClick={onProfileClick}
+                            className="p-2 bg-gray-100 dark:bg-zinc-800 hover:bg-gray-200 dark:hover:bg-zinc-700 text-gray-600 dark:text-zinc-400 rounded transition-colors"
+                            title="User Profile"
+                        >
+                            👤
                         </button>
                         <div className="absolute right-0 top-full mt-2 w-48 bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded shadow-lg hidden group-hover:block z-50">
                             <button

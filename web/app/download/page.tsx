@@ -28,11 +28,11 @@ export default function DownloadPage() {
                             <p className="text-zinc-500 mb-8">Requires macOS 11.0 or later</p>
 
                             <div className="space-y-3">
-                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.1/BioFocus_1.0.1_aarch64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-black font-bold hover:opacity-90 transition-opacity">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.1.0/BioFocus_1.1.0_aarch64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-black font-bold hover:opacity-90 transition-opacity">
                                     Download for Apple Silicon
                                     <span className="block text-xs font-normal opacity-70">M1, M2, M3 chips</span>
                                 </a>
-                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.1/BioFocus_1.0.1_x64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white font-medium hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.1.0/BioFocus_1.1.0_x64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white font-medium hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
                                     Download for Intel
                                 </a>
                             </div>
@@ -47,7 +47,7 @@ export default function DownloadPage() {
                             <p className="text-zinc-500 mb-8">Windows 10 & 11 (64-bit)</p>
 
                             <div className="space-y-3">
-                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.1/BioFocus_1.0.1_x64-setup.exe" className="block w-full py-3 px-4 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.1.0/BioFocus_1.1.0_x64-setup.exe" className="block w-full py-3 px-4 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">
                                     Download for Windows
                                     <span className="block text-xs font-normal opacity-70">.exe Installer</span>
                                 </a>
@@ -66,6 +66,17 @@ export default function DownloadPage() {
                                 <p className="text-zinc-500 text-sm ml-8">
                                     Open the downloaded <code>.dmg</code> file and drag the BioFocus icon to your Applications folder. On first launch, you may need to approve permissions for notifications and location access.
                                 </p>
+                                <div className="mt-4 ml-8 p-4 bg-yellow-50 dark:bg-yellow-900/20 rounded-lg border border-yellow-200 dark:border-yellow-800">
+                                    <p className="text-yellow-800 dark:text-yellow-200 text-xs font-semibold mb-1">
+                                        "App is damaged" Error?
+                                    </p>
+                                    <p className="text-yellow-700 dark:text-yellow-300 text-xs mb-2">
+                                        If macOS prevents opening the app, it's due to Apple's security check for non-App Store apps. Run this command in Terminal to fix it:
+                                    </p>
+                                    <code className="block bg-yellow-100 dark:bg-yellow-900/40 p-2 rounded text-xs font-mono text-yellow-900 dark:text-yellow-100 select-all">
+                                        xattr -cr /Applications/BioFocus.app
+                                    </code>
+                                </div>
                             </div>
                             <div>
                                 <h4 className="font-medium mb-2 flex items-center gap-2">
