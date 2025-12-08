@@ -16,11 +16,8 @@ export function LandingNav() {
                         <Link href="#features" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
                             Features
                         </Link>
-                        <Link href="#science" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
+                        <Link href="/blog" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
                             Science
-                        </Link>
-                        <Link href="#pricing" className="text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-green-600 dark:hover:text-green-400 transition-colors">
-                            Pricing
                         </Link>
                     </div>
 

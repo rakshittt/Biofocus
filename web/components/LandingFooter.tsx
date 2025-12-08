@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export function LandingFooter() {
     return (
         <footer className="bg-zinc-50 dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800 py-12">
@@ -16,17 +18,17 @@ export function LandingFooter() {
                     <div>
                         <h3 className="text-sm font-semibold text-zinc-900 dark:text-white uppercase tracking-wider mb-4">Product</h3>
                         <ul className="space-y-3">
-                            <li><a href="#" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Download</a></li>
-                            <li><a href="#" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Changelog</a></li>
-                            <li><a href="#" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Docs</a></li>
+                            <li><Link href="/download" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Download</Link></li>
+                            <li><Link href="/changelog" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Changelog</Link></li>
+                            <li><Link href="/docs" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Docs</Link></li>
                         </ul>
                     </div>
 
                     <div>
                         <h3 className="text-sm font-semibold text-zinc-900 dark:text-white uppercase tracking-wider mb-4">Legal</h3>
                         <ul className="space-y-3">
-                            <li><a href="#" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Privacy</a></li>
-                            <li><a href="#" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Terms</a></li>
+                            <li><Link href="/privacy" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Privacy</Link></li>
+                            <li><Link href="/terms" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-green-500">Terms</Link></li>
                         </ul>
                     </div>
                 </div>

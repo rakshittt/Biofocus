@@ -28,11 +28,11 @@ export default function DownloadPage() {
                             <p className="text-zinc-500 mb-8">Requires macOS 11.0 or later</p>
 
                             <div className="space-y-3">
-                                <a href="/downloads/BioFocus-macOS-Silicon.dmg" download className="block w-full py-3 px-4 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-black font-bold hover:opacity-90 transition-opacity">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.0/BioFocus_0.1.0_aarch64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-black font-bold hover:opacity-90 transition-opacity">
                                     Download for Apple Silicon
                                     <span className="block text-xs font-normal opacity-70">M1, M2, M3 chips</span>
                                 </a>
-                                <a href="/downloads/BioFocus-macOS-Intel.dmg" download className="block w-full py-3 px-4 rounded-xl bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white font-medium hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.0/BioFocus_0.1.0_x64.dmg" className="block w-full py-3 px-4 rounded-xl bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white font-medium hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
                                     Download for Intel
                                 </a>
                             </div>
@@ -47,7 +47,7 @@ export default function DownloadPage() {
                             <p className="text-zinc-500 mb-8">Windows 10 & 11 (64-bit)</p>
 
                             <div className="space-y-3">
-                                <a href="/downloads/BioFocus-Windows-Setup.exe" download className="block w-full py-3 px-4 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">
+                                <a href="https://github.com/rakshittt/Biofocus/releases/download/v1.0.0/BioFocus_0.1.0_x64-setup.exe" className="block w-full py-3 px-4 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">
                                     Download for Windows
                                     <span className="block text-xs font-normal opacity-70">.exe Installer</span>
                                 </a>
